@@ -1,0 +1,57 @@
+/* Estilos do Bento Grid */
+.bento-wrapper {
+  display: grid;
+  gap: 16px;
+  padding: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 140px;
+}
+.bento-card {
+  border: 1px solid #262626;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  background: transparent;
+  overflow: hidden;
+  position: relative;
+}
+.bento-card:hover {
+  border-color: #525252;
+  background: rgba(255, 255, 255, 0.02);
+}
+.bento-card.small {
+  grid-column: span 1;
+  grid-row: span 1;
+}
+.bento-card.medium {
+  grid-column: span 2;
+  grid-row: span 1;
+}
+.bento-card.wide {
+  grid-column: span 4;
+  grid-row: span 1;
+}
+.bento-card.large {
+  grid-column: span 2;
+  grid-row: span 2;
+}
+
+.card-title {
+  color: #a3a3a3;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 8px;
+}
+.card-text {
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
